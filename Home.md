@@ -1,6 +1,6 @@
 Welcome to the hen-radio wiki!
 
-## Hen
+Hen
 /hɛn/\
 Any type of bird in general, or a lobster.
 
