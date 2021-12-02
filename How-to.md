@@ -35,6 +35,7 @@ Once you have confirmation the file is minted,\
 it will take a few more minutes before the track appears on hen.radio\
 and it will not play at first, so be patient, go grab a coffee.
 
+# How to swap?
 The next step to sell your music, is to *swap*
  
 After Minting, the next step is to swap.
